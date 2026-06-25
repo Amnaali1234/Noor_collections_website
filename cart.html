@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your shopping cart at Noor Collections. Review items and proceed to checkout.">
+  <title>Shopping Cart | Noor Collections</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart">
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo__name">Noor Collections</span><span class="logo__tagline">Premium Fashion</span></a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="header-icon theme-toggle" aria-label="Toggle dark mode">☀</button>
+        <a href="wishlist.html" class="header-icon" aria-label="Wishlist">♥<span class="wishlist-count">0</span></a>
+        <a href="cart.html" class="header-icon" aria-label="Shopping cart">🛒<span class="cart-count">0</span></a>
+        <a href="login.html" class="header-icon" aria-label="Account">👤</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1 class="page-header__title">Shopping Cart</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Cart</span></nav>
+      </div>
+    </div>
+
+    <section class="container cart-layout">
+      <div>
+        <div id="cart-items"></div>
+      </div>
+      <aside class="cart-summary">
+        <h3>Order Summary</h3>
+        <div class="cart-summary__total">
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+        <a href="checkout.html" class="btn btn--gold" style="width:100%;">Proceed to Checkout</a>
+        <a href="shop.html" class="btn btn--outline" style="width:100%;margin-top:0.75rem;">Continue Shopping</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo"><span class="logo__name">Noor Collections</span><span class="logo__tagline">Premium Fashion</span></div>
+          <p>Elevating wardrobes with timeless elegance since 2014.</p>
+          <div class="social-links"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">in</a><a href="#" aria-label="Twitter">𝕏</a><a href="#" aria-label="Pinterest">P</a></div>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Categories</h4><ul><li><a href="shop.html?category=women">Women</a></li><li><a href="shop.html?category=men">Men</a></li><li><a href="shop.html?category=kids">Kids</a></li><li><a href="shop.html?category=sale">Sale</a></li></ul></div>
+        <div class="footer-col"><h4>Customer Care</h4><ul><li><a href="cart.html">Shopping Cart</a></li><li><a href="wishlist.html">Wishlist</a></li><li><a href="login.html">My Account</a></li><li><a href="contact.html">Help & Support</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Noor Collections. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

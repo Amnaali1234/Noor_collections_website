@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Noor Collections - Premium Fashion Brand. Discover luxury clothing for women, men, and kids. Elegant designs with timeless style.">
+  <meta name="keywords" content="Noor Collections, fashion, clothing, luxury, premium, women's fashion, men's fashion">
+  <meta name="author" content="Noor Collections">
+  <meta property="og:title" content="Noor Collections | Premium Fashion Brand">
+  <meta property="og:description" content="Discover luxury fashion at Noor Collections. Premium clothing for the modern wardrobe.">
+  <meta property="og:type" content="website">
+  <title>Noor Collections | Premium Fashion Brand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Noor Collections Home">
+        <span class="logo__name">Noor Collections</span>
+        <span class="logo__tagline">Premium Fashion</span>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="header-icon theme-toggle" aria-label="Switch to dark mode">🌙</button>
+        <a href="wishlist.html" class="header-icon" aria-label="Wishlist">♥<span class="wishlist-count">0</span></a>
+        <a href="cart.html" class="header-icon" aria-label="Shopping cart">🛒<span class="cart-count">0</span></a>
+        <a href="login.html" class="header-icon" aria-label="Account">👤</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero banner">
+      <div class="hero__bg" role="img" aria-label="Fashion model in elegant clothing"></div>
+      <div class="hero__overlay"></div>
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__label">Spring Collection 2026</span>
+          <h1 class="hero__title">Elevate Your Style with Timeless Elegance</h1>
+          <p class="hero__text">Discover curated collections of premium fashion. Where luxury meets contemporary design for the discerning wardrobe.</p>
+          <div class="hero__actions">
+            <a href="shop.html" class="btn btn--gold">Shop Collection</a>
+            <a href="categories.html" class="btn btn--outline" style="color:#fff;border-color:#fff;">Explore Categories</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Deals Countdown -->
+    <section class="deal-banner" aria-label="Featured deal">
+      <div class="container deal-banner__inner">
+        <div>
+          <h3>Flash Sale — Up to <span>50% Off</span></h3>
+          <p>Limited time offer on selected premium items</p>
+        </div>
+        <div id="deal-countdown" aria-live="polite"></div>
+        <a href="shop.html?category=sale" class="btn btn--gold">Shop Sale</a>
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="section section--grey" aria-label="Brand statistics">
+      <div class="container">
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-number" data-target="15000" data-suffix="+">0</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="500" data-suffix="+">0</span>
+            <span class="stat-label">Premium Products</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="25" data-suffix="+">0</span>
+            <span class="stat-label">Countries Served</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="12" data-suffix="">0</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" aria-labelledby="categories-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Browse</span>
+          <h2 id="categories-title" class="section__title">Shop by Category</h2>
+          <p class="section__subtitle">Curated collections for every style and occasion</p>
+        </header>
+        <div class="categories-grid">
+          <a href="shop.html?category=women" class="category-card">
+            <img src="https://www.rajasahib.com/cdn/shop/files/BB-016-0240-2.webp?v=1757069298" alt="Women's Collection">
+            <div class="category-card__overlay"><h3>Women</h3><span>Shop Now →</span></div>
+          </a>
+          <a href="shop.html?category=men" class="category-card">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=400&h=500&fit=crop" alt="Men's Collection">
+            <div class="category-card__overlay"><h3>Men</h3><span>Shop Now →</span></div>
+          </a>
+          <a href="shop.html?category=kids" class="category-card">
+            <img src="https://bachaaparty.com/cdn/shop/collections/Infant_Boys_323396c3-83a4-4c4b-98f9-6a40d0f732fb_1024x1024.jpg?v=1770726148" alt="Kids Collection">
+            <div class="category-card__overlay"><h3>Kids</h3><span>Shop Now →</span></div>
+          </a>
+          <a href="shop.html?category=new-arrivals" class="category-card">
+            <img src="https://ellena.pk/cdn/shop/files/5G1-67-369MRS_d41c4243-a402-4d99-88ab-a9b0fd5a786a.webp?v=1758609526&width=750" alt="New Arrivals">
+            <div class="category-card__overlay"><h3>New Arrivals</h3><span>Shop Now →</span></div>
+          </a>
+          <a href="shop.html?category=sale" class="category-card">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&h=500&fit=crop" alt="Sale Items">
+            <div class="category-card__overlay"><h3>Sale</h3><span>Up to 50% Off →</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section section--grey" aria-labelledby="featured-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Curated</span>
+          <h2 id="featured-title" class="section__title">Featured Products</h2>
+        </header>
+        <div class="product-grid" id="featured-products"></div>
+        <div class="text-center mt-2"><a href="shop.html" class="btn btn--outline">View All Products</a></div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section" aria-labelledby="new-arrivals-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Just In</span>
+          <h2 id="new-arrivals-title" class="section__title">New Arrivals</h2>
+        </header>
+        <div class="product-grid" id="new-arrivals"></div>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="section section--grey" aria-labelledby="bestsellers-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Popular</span>
+          <h2 id="bestsellers-title" class="section__title">Best Sellers</h2>
+        </header>
+        <div class="product-grid" id="best-sellers"></div>
+      </div>
+    </section>
+
+    <!-- Lookbook Gallery -->
+    <section class="section" aria-labelledby="lookbook-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Inspiration</span>
+          <h2 id="lookbook-title" class="section__title">Fashion Lookbook</h2>
+          <p class="section__subtitle">Style inspiration from our latest editorial shoot</p>
+        </header>
+        <div class="lookbook-grid">
+          <div class="lookbook-item lookbook-item--tall"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuiZctMcZE5D-soCbWpUoiEYvmXsj5v8-ysuFRBRQqqbMIICwKUJQiapdE&s=10" alt="Lookbook style 1"></div>
+          <div class="lookbook-item"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&h=400&fit=crop" alt="Lookbook style 2"></div>
+          <div class="lookbook-item"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&h=400&fit=crop" alt="Lookbook style 3"></div>
+          <div class="lookbook-item"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&h=400&fit=crop" alt="Lookbook style 4"></div>
+          <div class="lookbook-item"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=400&fit=crop" alt="Lookbook style 5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section section--grey" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Testimonials</span>
+          <h2 id="reviews-title" class="section__title">What Our Customers Say</h2>
+        </header>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"The quality of Noor Collections is unmatched. Every piece feels luxurious and the fit is perfect. My go-to brand for elegant fashion."</p>
+            <div class="review-card__author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Sarah Mitchell" class="review-card__avatar">
+              <div><div class="review-card__name">Sarah Mitchell</div><div class="review-card__role">Verified Buyer</div></div>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"Exceptional craftsmanship and attention to detail. The wool coat I purchased has become my signature piece. Highly recommend!"</p>
+            <div class="review-card__author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="James Anderson" class="review-card__avatar">
+              <div><div class="review-card__name">James Anderson</div><div class="review-card__role">Verified Buyer</div></div>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"Beautiful designs and fast shipping. The customer service team went above and beyond. Noor Collections sets the standard for premium fashion."</p>
+            <div class="review-card__author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Emma Rodriguez" class="review-card__avatar">
+              <div><div class="review-card__name">Emma Rodriguez</div><div class="review-card__role">Verified Buyer</div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="section" aria-labelledby="instagram-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">@noorcollections</span>
+          <h2 id="instagram-title" class="section__title">Follow Our Style</h2>
+        </header>
+        <div class="instagram-grid">
+          <a href="#" class="instagram-item"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop" alt="Instagram post 1"><span class="instagram-item__overlay">📷</span></a>
+          <a href="#" class="instagram-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuiZctMcZE5D-soCbWpUoiEYvmXsj5v8-ysuFRBRQqqbMIICwKUJQiapdE&s=10" alt="Instagram post 2"><span class="instagram-item__overlay">📷</span></a>
+          <a href="#" class="instagram-item"><img src="https://media.istockphoto.com/id/1092715214/photo/two-glad-positive-grinning-lady-stand-in-glasses-spectacles-street-style-stylish-trendy-cool.jpg?s=612x612&w=0&k=20&c=ypVq4SYum8SDK8S8or7jq6svxaKMSW4eSh4l1dlnmSU=" alt="Instagram post 3"><span class="instagram-item__overlay">📷</span></a>
+          <a href="#" class="instagram-item"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=300&h=300&fit=crop" alt="Instagram post 4"><span class="instagram-item__overlay">📷</span></a>
+          <a href="#" class="instagram-item"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=300&h=300&fit=crop" alt="Instagram post 5"><span class="instagram-item__overlay">📷</span></a>
+          <a href="#" class="instagram-item"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=300&h=300&fit=crop" alt="Instagram post 6"><span class="instagram-item__overlay">📷</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <div class="container">
+        <h2 id="newsletter-title" class="newsletter__title">Join the Noor Family</h2>
+        <p class="newsletter__text">Subscribe for exclusive offers, new arrivals, and style inspiration.</p>
+        <form class="newsletter-form" novalidate>
+          <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+          <button type="submit" class="btn btn--gold">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo"><span class="logo__name">Noor Collections</span><span class="logo__tagline">Premium Fashion</span></div>
+          <p>Elevating wardrobes with timeless elegance since 2014. Premium fashion for those who appreciate quality and style.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Pinterest">P</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="shop.html?category=women">Women</a></li>
+            <li><a href="shop.html?category=men">Men</a></li>
+            <li><a href="shop.html?category=kids">Kids</a></li>
+            <li><a href="shop.html?category=sale">Sale</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="login.html">My Account</a></li>
+            <li><a href="contact.html">Help & Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Noor Collections. All rights reserved. Premium Fashion Brand.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
